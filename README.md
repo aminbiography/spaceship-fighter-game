@@ -19,7 +19,7 @@ The game tracks the player's score and missed enemies. When the number of missed
 
 ## Project Objective
 
-**The objective of this project is to develop an interactive browser-based arcade game for coding exploration, research, and practical experimentation with web-based game development. It provides an opportunity to explore HTML5 Canvas rendering, JavaScript game logic, keyboard event handling, collision detection, animation loops, and responsive controls while understanding the fundamental concepts and techniques involved in creating interactive browser games.**
+**The objective of this project is to develop an interactive browser-based arcade game for coding exploration, research, and practical experimentation with web-based game development. It provides an opportunity to explore HTML5 Canvas rendering, JavaScript game logic, keyboard event handling, collision detection, animation loops, and responsive controls while understanding the core principles and techniques involved in creating interactive browser games.**
 
 ## Features
 
