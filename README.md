@@ -1,6 +1,6 @@
 <p align="center">  
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-16-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 16">
-  <img src="https://img.shields.io/static/v1?label=Development&amp;message=AI%20Assisted&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Development - AI Assisted">
+  <img src="https://img.shields.io/static/v1?label=Development&amp;message=AI--Assisted&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Development - AI-Assisted">
 </p> 
 
 ---
