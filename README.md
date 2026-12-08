@@ -1,13 +1,7 @@
 <p align="center">  
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-16-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 16">
-  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
+  <img src="https://img.shields.io/static/v1?label=Development&amp;message=AI%20Assisted&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Development - AI Assisted">
 </p> 
-
-<p align="center">
-  <img src="https://img.shields.io/static/v1?label=aminbiography%20%7C%20Repository&message=20&color=skyblue&style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 20">
-
-  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
-</p>
 
 ---
 
