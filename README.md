@@ -1,3 +1,9 @@
+<p align="center">  
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-20-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 20">
+  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
+</p> 
+
+
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-20-0EA5E9?style=for-the-badge&amp;labelColor=16A34A" alt="aminbiography | Repository 20">
 
